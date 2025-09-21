@@ -29,48 +29,6 @@ The `lootPools` array allows you to define collections of items that can be refe
 - "rewards": An array of item objects. See the [Advanced Loot Configuration](https://www.google.com/url?sa=E&source=gmail&q=https://github.com/cjcarw/BS-KeyRoom/wiki/Advanced-Loot-Configuration&authuser=1) page for a detailed breakdown of how to configure items, attachments, and quantities.
 Example
 
-"lootPools": [
-    {
-      "lootPoolName": "Military_Default",
-      "rewards": [
-        {
-          "name": "AKM",
-          "chanceToSpawn": 1.0,
-          "quantityMin": 1,
-          "quantityMax": 1,
-          "attachments": [
-            { "name": "Mag_AKM_30Rnd", "quantity": 1, "attachments": [] }
-          ]
-        },
-        {
-          "name": "PlateCarrierVest",
-          "chanceToSpawn": 0.5,
-          "quantityMin": 1,
-          "quantityMax": 1,
-          "attachments": []
-        }
-      ]
-    },
-    {
-      "lootPoolName": "Medical_Default",
-      "rewards": [
-        {
-          "name": "BandageDressing",
-          "chanceToSpawn": 1.0,
-          "quantityMin": 5,
-          "quantityMax": 10,
-          "attachments": []
-        },
-        {
-          "name": "Morphine",
-          "chanceToSpawn": 0.8,
-          "quantityMin": 2,
-          "quantityMax": 4,
-          "attachments": []
-        }
-      ]
-    }
-]
 
 In this example, two global loot pools are defined: Military_Default and Medical_Default. Any door can now be configured to spawn items from these pools.
 
