@@ -38,8 +38,8 @@ This file grants users access to admin-only features, primarily the `!kcreload` 
 
 This is the main configuration file. For now, the most important setting is `debug_build`.
 
-* `"debug_build": true` - Enables the in-game admin tool for easily creating door configs.
-* `"debug_build": false` - Disables the tool. **This should be set to `false` on a live server for security.**
+* `"debug_build": 1` - Enables the in-game admin tool for easily creating door configs.
+* `"debug_build": 0` - Disables the tool. **This should be set to `false` on a live server for security.**
 
 We will cover the other settings in the [Main Settings File](https://github.com/cjcarw/BS-KeyRoom/wiki/Main-Settings-(BS_KeyRoom_Settings.json)) guide.
 
