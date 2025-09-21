@@ -23,19 +23,12 @@ The `lootPools` array allows you to define collections of items that can be refe
 
 ### Structure of a Loot Pool
 
-```json
-{
-    "lootPoolName": "Unique_Pool_Name",
-    "rewards": [
-        // ... array of item definitions ...
-    ]
-}
 
 - "lootPoolName": A unique name you will use to reference this pool in your door configs.
 
 - "rewards": An array of item objects. See the [Advanced Loot Configuration](https://www.google.com/url?sa=E&source=gmail&q=https://github.com/cjcarw/BS-KeyRoom/wiki/Advanced-Loot-Configuration&authuser=1) page for a detailed breakdown of how to configure items, attachments, and quantities.
 Example
-```
+
 "lootPools": [
     {
       "lootPoolName": "Military_Default",
@@ -78,6 +71,6 @@ Example
       ]
     }
 ]
-```
+
 In this example, two global loot pools are defined: Military_Default and Medical_Default. Any door can now be configured to spawn items from these pools.
 
