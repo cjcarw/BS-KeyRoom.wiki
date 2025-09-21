@@ -18,5 +18,5 @@ This system is fully customizable through easy-to-use JSON configuration files.
 ## Where to Start?
 
 * **New to the mod?** Start with the [Installation](https://github.com/cjcarw/BS-KeyRoom/wiki/Installation) guide.
-* **Ready to configure?** Check out the [Initial Setup](https://github.com/cjcarw/BS-KeyRoom/wiki/Initial-Setup) and then move on to creating your first door.
+* **Ready to configure?** Check out the [Initial Setup](https://github.com/cjcarw/BS-KeyRoom/wiki/1.-Initial-Setup) and then move on to creating your first door.
 * **Looking for specifics?** Use the sidebar to navigate to the topic you need help with.
