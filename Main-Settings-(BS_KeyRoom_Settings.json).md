@@ -26,7 +26,7 @@ The `lootPools` array allows you to define collections of items that can be refe
 
 - "lootPoolName": A unique name you will use to reference this pool in your door configs.
 
-- "rewards": An array of item objects. See the [Advanced Loot Configuration](https://www.google.com/url?sa=E&source=gmail&q=https://github.com/cjcarw/BS-KeyRoom/wiki/Advanced-Loot-Configuration&authuser=1) page for a detailed breakdown of how to configure items, attachments, and quantities.
+- "rewards": An array of item objects. See the [Advanced Loot Configuration](https://github.com/cjcarw/BS-KeyRoom/wiki/3.-Advanced-Loot-System) page for a detailed breakdown of how to configure items, attachments, and quantities.
 Example
 
 
