@@ -33,6 +33,10 @@ The entire system is configured through JSON files — no scripting or PBO repac
 | Add vehicle rewards to my door | [5. Vehicle Spawning System](5.-Vehicle-Spawning-System) |
 | Customize keycard names and uses | [6. Keys and Keycards Configuration](6.-Keys-and-Keycards-Configuration) |
 | Configure global mod settings | [7. Main Settings](7.-Main-Settings-(BS_KeyRoom_Settings.json)) |
+| Use the in-game admin menu | [8. Admin Menu Guide](8.-Admin-Menu-Guide) |
+| Configure sounds and alarms | [9. Sounds and Alarms](9.-Sounds-and-Alarms) |
+| Integrate with DayZ Expansion (AI, Quests) | [10. Expansion Integration](10.-Expansion-Integration) |
+| Fix a problem | [11. FAQ & Troubleshooting](11.-FAQ-and-Troubleshooting) |
 
 ---
 
@@ -46,3 +50,7 @@ The entire system is configured through JSON files — no scripting or PBO repac
 6. [5. Vehicle Spawning System](5.-Vehicle-Spawning-System) ⬅️ *New page*
 7. [6. Keys and Keycards Configuration](6.-Keys-and-Keycards-Configuration)
 8. [7. Main Settings (BS\_KeyRoom\_Settings.json)](7.-Main-Settings-(BS_KeyRoom_Settings.json))
+9. [8. Admin Menu Guide](8.-Admin-Menu-Guide) ⬅️ *New page*
+10. [9. Sounds and Alarms](9.-Sounds-and-Alarms) ⬅️ *New page*
+11. [10. Expansion Integration](10.-Expansion-Integration) ⬅️ *New page*
+12. [11. FAQ & Troubleshooting](11.-FAQ-and-Troubleshooting) ⬅️ *New page*
